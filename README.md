@@ -22,3 +22,16 @@ Clone the repo and run the simulation to see the engine in action:
 git clone https://github.com/adityp06/structgen.git
 cd structgen
 python3 simulate.py
+
+
+## Roadmap
+- [x] Implement DFA builder for basic regex.
+- [x] Implement tokenizer-to-DFA mapping.
+- [x] Implement logit masking.
+- [x] Add OpenRouter API adapter for real model inference.
+- [ ] Add support for complex JSON schema compilation.
+- [ ] Wrap in an MCP (Model Context Protocol) server.
+
+## License
+MIT
+
