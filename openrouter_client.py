@@ -70,7 +70,7 @@ def generate_number():
 
         token_text = response.choices[0].message.content or ""
         generated_text += token_text
-        print(token_text, end="", flush=True)
+       # print(token_text, end="", flush=True)
         time.sleep(0.1)
 
     return generated_text
